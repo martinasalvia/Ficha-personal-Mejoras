@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ficha Personal - Martina Salvia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <h1>Ficha Personal</h1>
+    <button class="theme-btn" id="themeToggle">🌙</button>
+  </header>
+
+  <!-- PERFIL -->
+  <section class="perfil">
+    <img src="img/IMG_3540.JPG" class="foto-perfil" alt="Foto de perfil">
+    <div class="perfil-texto">
+      <h2 class="nombre">Martina Salvia</h2>
+      <p class="descripcion">Estudiante de Negocios Digitales. Me apasiona el marketing, el diseño y el mundo digital.</p>
+      <a href="#proyectos" class="btn btn--primary">Ver mis proyectos</a>
+    </div>
+  </section>
+
+  <!-- DATOS -->
+  <section class="datos-container">
+    <div class="dato-box">
+      <p class="label">Nombre Completo</p>
+      <p class="valor">Martina Salvia</p>
+    </div>
+    <div class="dato-box">
+      <p class="label">N° de Legajo</p>
+      <p class="valor">1174528</p>
+    </div>
+    <div class="dato-box">
+      <p class="label">Materia</p>
+      <p class="valor">Diseño y Desarrollo Web</p>
+    </div>
+    <div class="dato-box">
+      <p class="label">Curso</p>
+      <p class="valor">536117</p>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section id="proyectos" class="proyectos">
+    <div class="card">
+      <img src="img/imagenserie.jpg" alt="Fan Page">
+      <p class="titulo-card">Fan page</p>
+      <a href="https://martinasalvia.github.io/Trabajo-Fanpage/" target="_blank" rel="noopener">Fan Page Vieja</a>
+      <a href="https://martinasalvia.github.io/Fan-Page-Mejoras/" target="_blank" rel="noopener">Fan Page Mejoras</a>
+      <a href="https://github.com/martinasalvia/Fan-Page-Mejoras" target="_blank" rel="noopener">Repositorio</a>
+    </div>
+
+    <div class="card">
+      <img src="img/banner sofia.jpg" alt="Local Comercial">
+      <p class="titulo-card">Local comercial</p>
+      <a href="https://martinasalvia.github.io/Local-Comercial---Java/" target="_blank" rel="noopener">Local Comercial Viejo</a>
+      <a href="https://martinasalvia.github.io/Local-Comercial-Mejoras/" target="_blank" rel="noopener">Local Comercial Mejoras</a>
+      <a href="https://github.com/martinasalvia/Local-Comercial-Mejoras" target="_blank" rel="noopener">Repositorio</a>
+      <a href="documentos/Proyecto Local Comercial - Martina Salvia.pdf" target="_blank" rel="noopener">Documentación</a>
+    </div>
+
+    <div class="card">
+      <img src="img/centrocomercial.JPG" alt="Centro Comercial">
+      <p class="titulo-card">Centro comercial</p>
+      <a href="https://contrerasleonel.github.io/MindAndDesign/index.html" target="_blank" rel="noopener">Centro Comercial</a>
+      <a href="https://github.com/contrerasleonel/MindAndDesign" target="_blank" rel="noopener">Repositorio</a>
+      <a href="documentos/Documento de Proceso de Diseño - Mind and Design.pdf" target="_blank" rel="noopener">Documentación</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    © 2025 Todos los derechos reservados
+  </footer>
+
+  <!-- SCRIPT MODO NOCTURNO -->
+  <script>
+    const btn = document.querySelector(".theme-btn");
+    const body = document.body;
+
+    btn.onclick = function () {
+      body.classList.toggle("dark-mode");
+      btn.innerHTML = body.classList.contains("dark-mode") ? "☀️" : "🌙";
+    };
+  </script>
+
+</body>
+</html>
